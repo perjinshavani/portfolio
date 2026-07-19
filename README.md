@@ -1,28 +1,28 @@
 
-# My Portfolio
+# Min Portfolio
 
-Welcome to my GitHub portfolio!
+Välkommen till min GitHub-portfolio!
 
-I am a Frontend Development student at Lexicon, where I am learning modern web development. This portfolio showcases the projects I have built during my studies and my journey as a frontend developer.
+Jag studerar frontendutveckling på Lexicon och lär mig modern webbutveckling. Här samlar jag de projekt jag har byggt under utbildningen och visar min utveckling som frontendutvecklare.
 
-## Projects
+## Projekt
 
 ### Task Tracker
-A task management application built with TypeScript. Users can add, complete, delete, and filter tasks.
+En uppgiftshanteringsapplikation byggd med TypeScript. Användaren kan lägga till, markera som klara, ta bort och filtrera uppgifter.
 
-### Recipe Website
-A responsive recipe website built with HTML and CSS, focusing on semantic HTML, CSS Grid, and modern web design.
+### Receptsida
+En responsiv receptwebbplats byggd med HTML och CSS, med fokus på semantisk HTML, CSS Grid och modern webbdesign.
 
 ### Nature Explorer
-A Next.js application that showcases places in Sweden using reusable React components and responsive design.
+En webbapplikation byggd med Next.js som presenterar olika platser i Sverige med hjälp av återanvändbara React-komponenter och responsiv design.
 
 ### The Universe
-A Next.js project exploring routing, layouts, components, and modern frontend development.
+Ett Next.js-projekt där jag arbetade med routing, layouts, komponenter och modern frontendutveckling.
 
 ### Futurama API
-A Next.js application that fetches character data from the Futurama API. It demonstrates API requests, dynamic routes, and search parameters.
+En webbapplikation byggd med Next.js som hämtar data från Futurama API. Projektet visar hur man arbetar med API-anrop, dynamiska routes och `searchParams`.
 
-## Technologies
+## Tekniker
 
 - HTML
 - CSS
@@ -33,10 +33,12 @@ A Next.js application that fetches character data from the Futurama API. It demo
 - Tailwind CSS
 - Git & GitHub
 
-## About Me
+## Om mig
 
-I enjoy learning new technologies and building modern, user-friendly web applications. I am continuously improving my skills through hands-on projects and look forward to gaining experience as a frontend developer.
+Jag tycker om att lära mig nya tekniker och bygga moderna, användarvänliga webbapplikationer. Genom praktiska projekt utvecklar jag kontinuerligt mina kunskaper och ser fram emot att få arbeta som frontendutvecklare.
 
-## Contact
+## Kontakt
 
 GitHub: https://github.com/perjinshavani
+
+

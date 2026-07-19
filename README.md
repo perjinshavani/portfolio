@@ -1,30 +1,28 @@
 
-My frontend portfolio and projects built with React, Next.js and TypeScript.
+# My Portfolio
 
-Hi, I'm Perjin
+Welcome to my GitHub portfolio!
 
-I am a Frontend Development student at Lexicon with a passion for creating modern and responsive web applications.
+I am a Frontend Development student at Lexicon, where I am learning modern web development. This portfolio showcases the projects I have built during my studies and my journey as a frontend developer.
 
-This portfolio showcases some of the projects I have built during my studies.
+## Projects
 
-Projects
+### Task Tracker
+A task management application built with TypeScript. Users can add, complete, delete, and filter tasks.
 
-🍽️ Recipe Website
-A responsive recipe website built with HTML and CSS, focusing on semantic HTML, CSS Grid and responsive design.
+### Recipe Website
+A responsive recipe website built with HTML and CSS, focusing on semantic HTML, CSS Grid, and modern web design.
 
-🌿 Nature Explorer
-A Next.js application for exploring nature locations.
+### Nature Explorer
+A Next.js application that showcases places in Sweden using reusable React components and responsive design.
 
- 👽 Futurama API
-A Next.js project that fetches data from a REST API and includes dynamic routes, searchParams and error handling.
+### The Universe
+A Next.js project exploring routing, layouts, components, and modern frontend development.
 
- ✅ Task Tracker
-A TypeScript application for managing tasks with validation and Local Storage.
+### Futurama API
+A Next.js application that fetches character data from the Futurama API. It demonstrates API requests, dynamic routes, and search parameters.
 
-🌌 The Universe
-A website built with Next.js using reusable React components.
-
- Skills
+## Technologies
 
 - HTML
 - CSS
@@ -32,4 +30,13 @@ A website built with Next.js using reusable React components.
 - TypeScript
 - React
 - Next.js
+- Tailwind CSS
 - Git & GitHub
+
+## About Me
+
+I enjoy learning new technologies and building modern, user-friendly web applications. I am continuously improving my skills through hands-on projects and look forward to gaining experience as a frontend developer.
+
+## Contact
+
+GitHub: https://github.com/perjinshavani

@@ -41,4 +41,8 @@ Jag tycker om att lära mig nya tekniker och bygga moderna, användarvänliga we
 
 GitHub: https://github.com/perjinshavani
 
+www.linkedin.com/in/perjn-shavani-436022387
+                                                                                              
+
+
 
